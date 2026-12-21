@@ -19,7 +19,7 @@ export function FuseStage({ prompt, letter, exploded, tick, onCancel, onContinue
         role="alertdialog"
         aria-modal="true"
         aria-labelledby="batata-bum"
-        className="fixed inset-0 z-40 flex flex-col items-center justify-center bg-[#ff5a4f] px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[env(safe-area-inset-top)] text-center text-ink"
+        className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-[#ff5a4f] px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[env(safe-area-inset-top)] text-center text-ink"
       >
         <p id="batata-bum" className="font-display text-[7rem] font-extrabold leading-none">
           BUM!
@@ -41,7 +41,7 @@ export function FuseStage({ prompt, letter, exploded, tick, onCancel, onContinue
       role="dialog"
       aria-modal="true"
       aria-label="Batata acesa"
-      className="fixed inset-0 z-40 flex flex-col bg-accent px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.5rem)] text-ink"
+      className="fixed inset-0 z-[60] flex flex-col bg-accent px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.75rem)] text-ink"
     >
       <div className="flex justify-end">
         <button type="button" onClick={onCancel} className="min-h-11 px-2 text-sm font-semibold">

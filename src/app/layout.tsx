@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description:
     'Imagem e Ação, Espião, Vítima, Detetive ou Ladrão, Quem Sou Eu? e Batata Quente em um só celular, com ou sem internet.',
   applicationName: 'Game Center',
-  appleWebApp: { capable: true, title: 'Game Center', statusBarStyle: 'black-translucent' },
+  appleWebApp: { capable: true, title: 'Game Center' },
   formatDetection: { telephone: false },
   icons: { icon: '/icons/icon-192.png', apple: '/icons/apple-touch-icon.png' },
 };
@@ -35,10 +35,14 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`${lexend.variable} ${bricolage.variable}`}>
       <body className="min-h-[100dvh]">
-        {/* Faixa sólida sob a barra de status: o Safari usa a cor dela em vez de desfocar o conteúdo. */}
+        {/*
+          Faixa fixa, opaca e de largura total no topo. No iOS 26, o Safari só troca o desfoque
+          da borda superior por cor sólida quando encontra um elemento assim cobrindo os primeiros
+          pixels da tela; com menos de ~12px de altura ele não conta.
+        */}
         <div
           aria-hidden
-          className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[env(safe-area-inset-top)] bg-ground"
+          className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[calc(env(safe-area-inset-top)+0.75rem)] bg-ground"
         />
         {children}
         <ServiceWorkerRegister />

@@ -29,7 +29,7 @@ export function RoundTimer({
   const seconds = String(timeLeft % 60).padStart(2, '0');
 
   return (
-    <div className="sticky top-[calc(4rem+1px+env(safe-area-inset-top))] z-20 -mx-4 bg-ground px-4 pb-3 pt-1">
+    <div className="sticky top-[calc(4.75rem+1px+env(safe-area-inset-top))] z-20 -mx-4 bg-ground px-4 pb-3 pt-1">
       <div className="flex items-center gap-1">
         <span
           role="timer"

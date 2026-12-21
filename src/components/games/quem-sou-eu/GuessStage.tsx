@@ -43,7 +43,7 @@ export function GuessStage({
       role="dialog"
       aria-modal="true"
       aria-label="Rodada em andamento"
-      className="fixed inset-0 z-40 flex flex-col bg-accent pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.5rem)] text-ink transition-colors duration-150"
+      className="fixed inset-0 z-[60] flex flex-col bg-accent pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.75rem)] text-ink transition-colors duration-150"
       style={flashStyle ? { backgroundColor: flashStyle.background } : undefined}
     >
       <div className="flex items-center justify-between gap-3 px-3">

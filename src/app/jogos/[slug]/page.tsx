@@ -46,7 +46,7 @@ export default async function GamePage({ params }: GamePageProps) {
 
   return (
     <div className="mx-auto max-w-lg" style={{ '--game': game.color } as CSSProperties}>
-      <header className="sticky top-0 z-30 border-b border-white/5 bg-ground pt-[env(safe-area-inset-top)]">
+      <header className="sticky top-0 z-30 border-b border-white/5 bg-ground pt-[calc(env(safe-area-inset-top)+0.75rem)]">
         <div className="flex h-16 items-center gap-2 pl-1.5 pr-1">
           <Link
             href="/"
