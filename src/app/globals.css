@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-lexend), ui-sans-serif, system-ui, sans-serif;
+  --color-ground: #1f1d36;
+  --color-surface: #2a2846;
+  --color-raised: #3a3760;
+  --color-ink: #17152b;
+  --color-text: #f6f4ff;
+  --color-muted: #b9b5d6;
+  --color-accent: var(--game, #ffcb47);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--color-ground);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: anywhere;
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  button,
+  a,
+  summary {
+    touch-action: manipulation;
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-text);
+    outline-offset: 2px;
+  }
+}
+
+dialog[open] {
+  animation: sheet-in 220ms ease-out;
+}
+
+dialog::backdrop {
+  background: rgb(10 9 22 / 0.7);
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(2rem);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  dialog[open] {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
