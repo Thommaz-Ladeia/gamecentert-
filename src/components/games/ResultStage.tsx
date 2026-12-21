@@ -8,13 +8,21 @@ interface ResultStageProps {
   players: Array<{ name: string; role: string; note?: string; highlight: boolean }>;
   onPlayAgain: () => void;
   onOpenSetup: () => void;
+  playAgainLabel?: string;
 }
 
-export function ResultStage({ title, facts, players, onPlayAgain, onOpenSetup }: ResultStageProps) {
+export function ResultStage({
+  title,
+  facts,
+  players,
+  onPlayAgain,
+  onOpenSetup,
+  playAgainLabel = 'Nova rodada',
+}: ResultStageProps) {
   return (
     <div>
       <div className="rounded-3xl bg-accent p-6 text-ink">
-        <h2 className="text-3xl font-bold leading-tight tracking-tight">{title}</h2>
+        <h2 className="font-display text-3xl font-bold leading-tight tracking-tight">{title}</h2>
         <dl className="mt-6 space-y-4">
           {facts.map((fact) => (
             <div key={fact.label}>
@@ -42,7 +50,7 @@ export function ResultStage({ title, facts, players, onPlayAgain, onOpenSetup }:
       <ActionBar>
         <Button onClick={onOpenSetup}>Configurar</Button>
         <Button variant="primary" onClick={onPlayAgain}>
-          Nova rodada
+          {playAgainLabel}
         </Button>
       </ActionBar>
     </div>

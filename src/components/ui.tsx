@@ -4,7 +4,7 @@ import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { Check, Plus, X } from 'lucide-react';
 
 const BUTTON_VARIANTS = {
-  primary: 'bg-accent text-ink',
+  primary: 'bg-accent text-ink shadow-[inset_0_1px_0_rgb(255_255_255/0.4)]',
   secondary: 'bg-raised text-text',
 };
 
@@ -16,7 +16,7 @@ export function Button({ variant = 'secondary', className = '', ...props }: Butt
   return (
     <button
       type="button"
-      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 py-2 text-base font-semibold leading-tight transition-transform active:scale-[0.98] disabled:opacity-40 ${BUTTON_VARIANTS[variant]} ${className}`}
+      className={`inline-flex min-h-13 items-center justify-center gap-2 rounded-2xl px-4 py-2 text-base font-semibold leading-tight transition-transform active:scale-[0.98] disabled:opacity-40 ${BUTTON_VARIANTS[variant]} ${className}`}
       {...props}
     />
   );
@@ -26,8 +26,8 @@ export function Button({ variant = 'secondary', className = '', ...props }: Butt
 export function ActionBar({ children }: { children: ReactNode }) {
   return (
     <>
-      <div aria-hidden className="h-20" />
-      <div className="fixed inset-x-0 bottom-0 z-30 bg-ground pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-12px_16px_var(--color-ground)]">
+      <div aria-hidden className="h-24" />
+      <div className="fixed inset-x-0 bottom-0 z-30 bg-linear-to-t from-ground from-70% to-transparent pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-6">
         <div className="mx-auto flex max-w-lg gap-3 px-4 *:flex-1">{children}</div>
       </div>
     </>
@@ -76,7 +76,7 @@ interface OptionPickerProps {
 export function OptionPicker({ label, options, value, onChange }: OptionPickerProps) {
   return (
     <Field label={label}>
-      <div className="flex gap-1 rounded-xl bg-surface p-1">
+      <div className="flex gap-1 rounded-2xl bg-surface p-1">
         {options.map((option) => (
           <button
             key={option.value}
@@ -84,7 +84,7 @@ export function OptionPicker({ label, options, value, onChange }: OptionPickerPr
             aria-pressed={option.value === value}
             disabled={option.disabled}
             onClick={() => onChange(option.value)}
-            className={`min-h-11 flex-1 rounded-lg px-1 text-sm transition-colors disabled:opacity-30 ${
+            className={`min-h-11 flex-1 rounded-xl px-1 text-sm transition-colors disabled:opacity-30 ${
               option.value === value ? 'bg-accent font-semibold text-ink' : 'text-muted'
             }`}
           >

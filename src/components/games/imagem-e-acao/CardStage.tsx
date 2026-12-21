@@ -45,7 +45,7 @@ export function CardStage({
     return (
       <div className="rounded-3xl bg-surface p-6">
         <p className="text-base text-muted">Vez da equipe</p>
-        <p className="mt-1 flex items-center gap-3 text-4xl font-bold leading-tight tracking-tight">
+        <p className="font-display mt-1 flex items-center gap-3 text-4xl font-bold leading-tight tracking-tight">
           <span aria-hidden className="size-5 shrink-0 rounded-full" style={{ backgroundColor: team.color }} />
           {team.name}
         </p>
@@ -83,7 +83,7 @@ export function CardStage({
         </div>
         {wordVisible ? (
           <div>
-            <p data-testid="word" className="text-4xl font-bold leading-[1.1] tracking-tight">
+            <p data-testid="word" className="font-display text-4xl font-bold leading-[1.1] tracking-tight">
               {card.word}
             </p>
             <p className="mt-2 text-base">{MODE_LABELS[card.suggestedMode]}</p>

@@ -128,3 +128,62 @@ export interface VdlStartRoundResponse {
   victimCount: number;
   assignments: VdlPlayerAssignment[];
 }
+
+export type QuemSouEuCategoryId =
+  | 'personagens'
+  | 'animais'
+  | 'profissoes'
+  | 'objetos'
+  | 'comidas'
+  | 'lugares';
+
+export interface QuemSouEuCategoryInfo {
+  id: QuemSouEuCategoryId;
+  label: string;
+  totalCards: number;
+}
+
+export interface QuemSouEuCard {
+  id: string;
+  word: string;
+  category: QuemSouEuCategoryId;
+}
+
+export interface QuemSouEuDrawRequest {
+  categories: QuemSouEuCategoryId[];
+  excludeIds?: string[];
+}
+
+export interface QuemSouEuDrawResponse {
+  card: QuemSouEuCard;
+  deckReshuffled: boolean;
+}
+
+export type BatataThemeId = 'comida' | 'natureza' | 'cultura' | 'cotidiano' | 'desafios';
+
+export interface BatataThemeInfo {
+  id: BatataThemeId;
+  label: string;
+  totalPrompts: number;
+}
+
+export interface BatataPrompt {
+  id: string;
+  text: string;
+  theme: BatataThemeId;
+}
+
+export type BatataFuse = 'curta' | 'media' | 'longa';
+
+export interface BatataDrawRequest {
+  themes: BatataThemeId[];
+  excludeIds?: string[];
+  withLetter: boolean;
+}
+
+export interface BatataDrawResponse {
+  prompt: BatataPrompt;
+  /** Letra inicial das respostas, quando o tema permite e a opção está ligada. */
+  letter: string | null;
+  deckReshuffled: boolean;
+}

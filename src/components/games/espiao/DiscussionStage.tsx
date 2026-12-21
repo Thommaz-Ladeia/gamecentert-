@@ -34,7 +34,7 @@ export function DiscussionStage({
 
       <div className="rounded-3xl bg-accent p-6 text-ink">
         <p className="text-base font-medium">Quem faz a primeira pergunta</p>
-        <p className="mt-1 text-3xl font-bold leading-tight tracking-tight">{firstAskerName}</p>
+        <p className="font-display mt-1 text-3xl font-bold leading-tight tracking-tight">{firstAskerName}</p>
       </div>
 
       <section>

@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     id: '/',
     name: 'Game Center',
     short_name: 'Game Center',
-    description: 'Três jogos de roda em um só celular, com ou sem internet.',
+    description: 'Cinco jogos de roda em um só celular, com ou sem internet.',
     lang: 'pt-BR',
     start_url: '/',
     scope: '/',

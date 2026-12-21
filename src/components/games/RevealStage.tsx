@@ -53,7 +53,7 @@ export function RevealStage({
             <p className="text-base font-medium">{card.playerName}</p>
             <div>
               <p className="text-base font-medium">{card.label}</p>
-              <p className="mt-1 text-4xl font-bold leading-[1.1] tracking-tight">{card.title}</p>
+              <p className="font-display mt-1 text-4xl font-bold leading-[1.1] tracking-tight">{card.title}</p>
               {card.detail && <p className="mt-3 text-xl font-semibold">{card.detail}</p>}
             </div>
             <p className="text-base leading-relaxed">{card.hint}</p>
@@ -71,7 +71,7 @@ export function RevealStage({
           </p>
           <div>
             <p className="text-base text-muted">Passe o celular para</p>
-            <p className="mt-1 text-4xl font-bold leading-[1.1] tracking-tight">{card.playerName}</p>
+            <p className="font-display mt-1 text-4xl font-bold leading-[1.1] tracking-tight">{card.playerName}</p>
           </div>
           <Button variant="primary" onClick={onRevealCard}>
             Ver minha carta

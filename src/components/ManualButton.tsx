@@ -42,7 +42,7 @@ export function ManualButton({ title, manual }: { title: string; manual: Manual 
         className="mx-auto mb-0 mt-auto h-[90dvh] max-h-none w-full max-w-lg flex-col overflow-hidden rounded-t-3xl bg-surface text-text open:flex"
       >
         <div className="flex shrink-0 items-center justify-between gap-3 pb-1 pl-5 pr-3 pt-3">
-          <h2 id="manual-title" className="text-xl font-bold leading-tight">
+          <h2 id="manual-title" className="font-display text-xl font-bold leading-tight">
             Como jogar {title}
           </h2>
           <button

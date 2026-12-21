@@ -17,7 +17,7 @@ export function VictoryBanner({ winner, teams, totalRounds, onPlayAgain, onOpenS
   return (
     <div>
       <div className="rounded-3xl bg-accent p-6 text-ink">
-        <h2 className="text-4xl font-bold leading-tight tracking-tight">Equipe {winner.name} venceu!</h2>
+        <h2 className="font-display text-4xl font-bold leading-tight tracking-tight">Equipe {winner.name} venceu!</h2>
         <p className="mt-3 text-base">
           Partida de {totalRounds} {totalRounds === 1 ? 'rodada' : 'rodadas'}.
         </p>
@@ -27,7 +27,7 @@ export function VictoryBanner({ winner, teams, totalRounds, onPlayAgain, onOpenS
           <li key={team.id} className="flex items-center gap-3 py-3 text-lg">
             <span aria-hidden className="size-3 shrink-0 rounded-full" style={{ backgroundColor: team.color }} />
             <span className="flex-1">{team.name}</span>
-            <span className="text-2xl font-bold tabular-nums">{team.score}</span>
+            <span className="font-display text-2xl font-bold tabular-nums">{team.score}</span>
           </li>
         ))}
       </ol>

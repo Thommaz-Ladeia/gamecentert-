@@ -1,10 +1,12 @@
 # Game Center
 
-Três jogos de roda para jogar com um só celular:
+Cinco jogos de roda para jogar com um só celular:
 
-- **Imagem e Ação:** desenho e mímica em equipes, com 250 cartas.
-- **Espião:** todos sabem o local secreto, menos um. São 60 locais.
+- **Imagem e Ação:** desenho e mímica em equipes, com 400 cartas.
+- **Espião:** todos sabem o local secreto, menos um. São 100 locais.
 - **Vítima, Detetive ou Ladrão:** papéis secretos e piscadas.
+- **Quem Sou Eu?:** celular na testa e dicas da equipe. Incline para marcar acerto ou pular. São 180 palavras.
+- **Batata Quente:** um tema, um pavio secreto e o celular passando de mão em mão. São 100 temas.
 
 É um PWA em Next.js, sem backend nem banco de dados. Instala no celular e funciona sem internet depois da primeira abertura. O progresso fica salvo no próprio aparelho.
 
@@ -38,6 +40,8 @@ Abra o app uma vez com internet antes de usar offline.
 |---|---|
 | Cartas | `src/game/data/imagem-e-acao.ts` |
 | Locais e papéis | `src/game/data/espiao.ts` |
+| Palavras do Quem Sou Eu? | `src/game/data/quem-sou-eu.ts` |
+| Temas da Batata Quente | `src/game/data/batata-quente.ts` |
 | Manuais | `src/game/manuals.ts` |
 | Nomes e cores dos jogos | `src/game/games.ts` |
 

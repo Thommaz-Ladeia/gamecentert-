@@ -6,3 +6,7 @@ export * from './data/espiao.ts';
 export * from './imagem-e-acao.ts';
 export * from './espiao.ts';
 export * from './vitima-detetive-ladrao.ts';
+export * from './data/quem-sou-eu.ts';
+export * from './data/batata-quente.ts';
+export * from './quem-sou-eu.ts';
+export * from './batata-quente.ts';

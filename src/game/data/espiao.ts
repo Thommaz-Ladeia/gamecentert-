@@ -25,7 +25,7 @@ export const ESPIAO_THEMES: EspiaoThemeMeta[] = [
 ];
 
 export const ESPIAO_LOCATIONS: EspiaoLocation[] = [
-  // Cotidiano & Cidade (15)
+  // Cotidiano & Cidade (25)
   {
     id: 'cot-01',
     name: 'Hospital',
@@ -116,8 +116,68 @@ export const ESPIAO_LOCATIONS: EspiaoLocation[] = [
     theme: 'cotidiano',
     roles: ['Frentista', 'Motorista com pressa', 'Caminhoneiro', 'Atendente da conveniência', 'Motoqueiro', 'Gerente', 'Lavador de carros'],
   },
+  {
+    id: 'cot-16',
+    name: 'Escritório',
+    theme: 'cotidiano',
+    roles: ['Chefe', 'Estagiário(a)', 'Analista', 'Faxineiro(a)', 'Recepcionista', 'Técnico de TI', 'Cliente em reunião'],
+  },
+  {
+    id: 'cot-17',
+    name: 'Feira Livre',
+    theme: 'cotidiano',
+    roles: ['Feirante', 'Freguesa', 'Pasteleiro', 'Vendedor de caldo de cana', 'Fiscal da prefeitura', 'Carregador', 'Criança pedindo prova'],
+  },
+  {
+    id: 'cot-18',
+    name: 'Shopping Center',
+    theme: 'cotidiano',
+    roles: ['Vendedor(a) de loja', 'Segurança', 'Cliente', 'Atendente da praça de alimentação', 'Faxineiro(a)', 'Manobrista', 'Adolescente passeando'],
+  },
+  {
+    id: 'cot-19',
+    name: 'Lavanderia',
+    theme: 'cotidiano',
+    roles: ['Atendente', 'Cliente', 'Passadeira', 'Entregador', 'Dono(a)', 'Técnico de máquinas', 'Estudante sem máquina em casa'],
+  },
+  {
+    id: 'cot-20',
+    name: 'Consultório de Dentista',
+    theme: 'cotidiano',
+    roles: ['Dentista', 'Paciente com medo', 'Assistente', 'Secretária', 'Criança com aparelho', 'Representante de laboratório', 'Acompanhante'],
+  },
+  {
+    id: 'cot-21',
+    name: 'Prefeitura',
+    theme: 'cotidiano',
+    roles: ['Prefeito(a)', 'Vereador(a)', 'Assessor(a)', 'Cidadão reclamando', 'Jornalista', 'Funcionário(a) do protocolo', 'Segurança'],
+  },
+  {
+    id: 'cot-22',
+    name: 'Biblioteca',
+    theme: 'cotidiano',
+    roles: ['Bibliotecário(a)', 'Estudante', 'Pesquisador(a)', 'Leitor(a) idoso', 'Contador(a) de histórias', 'Estagiário(a)', 'Criança barulhenta'],
+  },
+  {
+    id: 'cot-23',
+    name: 'Portaria de Prédio',
+    theme: 'cotidiano',
+    roles: ['Porteiro', 'Síndico(a)', 'Morador(a)', 'Entregador de aplicativo', 'Zelador', 'Visitante', 'Corretor de imóveis'],
+  },
+  {
+    id: 'cot-24',
+    name: 'Autoescola',
+    theme: 'cotidiano',
+    roles: ['Instrutor(a)', 'Aluno(a) nervoso', 'Examinador do Detran', 'Recepcionista', 'Dono(a) da autoescola', 'Mecânico', 'Pai/Mãe do aluno'],
+  },
+  {
+    id: 'cot-25',
+    name: 'Ônibus Lotado',
+    theme: 'cotidiano',
+    roles: ['Motorista', 'Cobrador', 'Passageiro em pé', 'Idoso(a) no assento preferencial', 'Estudante', 'Vendedor ambulante', 'Fiscal de linha'],
+  },
 
-  // Viagem & Aventura (15)
+  // Viagem & Aventura (25)
   {
     id: 'via-01',
     name: 'Aeroporto',
@@ -208,8 +268,68 @@ export const ESPIAO_LOCATIONS: EspiaoLocation[] = [
     theme: 'viagem_aventura',
     roles: ['Piloto do balão', 'Casal apaixonado', 'Turista com vertigem', 'Fotógrafo', 'Meteorologista', 'Influenciador(a)', 'Aniversariante'],
   },
+  {
+    id: 'via-16',
+    name: 'Rodoviária',
+    theme: 'viagem_aventura',
+    roles: ['Motorista de ônibus', 'Viajante com mala', 'Vendedor de passagens', 'Carregador de bagagem', 'Lanchonetista', 'Segurança', 'Família se despedindo'],
+  },
+  {
+    id: 'via-17',
+    name: 'Trilha na Montanha',
+    theme: 'viagem_aventura',
+    roles: ['Guia de trilha', 'Trilheiro experiente', 'Iniciante cansado', 'Fotógrafo de natureza', 'Guarda-parque', 'Biólogo(a)', 'Turista perdido'],
+  },
+  {
+    id: 'via-18',
+    name: 'Recife de Coral',
+    theme: 'viagem_aventura',
+    roles: ['Instrutor de mergulho', 'Mergulhador(a)', 'Biólogo(a) marinho', 'Capitão do barco', 'Turista com snorkel', 'Fotógrafo subaquático', 'Pescador local'],
+  },
+  {
+    id: 'via-19',
+    name: 'Barco de Pesca',
+    theme: 'viagem_aventura',
+    roles: ['Capitão', 'Pescador', 'Marinheiro', 'Cozinheiro de bordo', 'Turista enjoado', 'Mecânico do motor', 'Aprendiz'],
+  },
+  {
+    id: 'via-20',
+    name: 'Pousada no Interior',
+    theme: 'viagem_aventura',
+    roles: ['Dono(a) da pousada', 'Hóspede', 'Cozinheira', 'Camareira', 'Guia local', 'Casal em lua de mel', 'Cachorro da casa'],
+  },
+  {
+    id: 'via-21',
+    name: 'Expedição ao Polo Sul',
+    theme: 'viagem_aventura',
+    roles: ['Líder da expedição', 'Cientista', 'Médico(a)', 'Piloto de trenó', 'Fotógrafo(a)', 'Cozinheiro(a)', 'Meteorologista'],
+  },
+  {
+    id: 'via-22',
+    name: 'Caravana no Deserto',
+    theme: 'viagem_aventura',
+    roles: ['Guia beduíno', 'Cameleiro', 'Comerciante', 'Turista com protetor solar', 'Arqueólogo(a)', 'Cozinheiro(a)', 'Músico'],
+  },
+  {
+    id: 'via-23',
+    name: 'Motorhome na Estrada',
+    theme: 'viagem_aventura',
+    roles: ['Motorista', 'Copiloto com o mapa', 'Criança perguntando se falta muito', 'Avó', 'Cachorro', 'Mecânico de beira de estrada', 'Caroneiro'],
+  },
+  {
+    id: 'via-24',
+    name: 'Acampamento Base no Everest',
+    theme: 'viagem_aventura',
+    roles: ['Alpinista', 'Guia sherpa', 'Médico(a) de altitude', 'Cozinheiro(a)', 'Repórter', 'Fotógrafo(a)', 'Carregador'],
+  },
+  {
+    id: 'via-25',
+    name: 'Selva Amazônica',
+    theme: 'viagem_aventura',
+    roles: ['Guia ribeirinho', 'Biólogo(a)', 'Turista', 'Pescador', 'Fotógrafo(a)', 'Indígena anfitrião', 'Barqueiro'],
+  },
 
-  // Cultura & Lazer (15)
+  // Cultura & Lazer (25)
   {
     id: 'ent-01',
     name: 'Cinema',
@@ -300,8 +420,68 @@ export const ESPIAO_LOCATIONS: EspiaoLocation[] = [
     theme: 'entretenimento',
     roles: ['Apresentador(a)', 'Convidado famoso', 'Plateia', 'Diretor(a)', 'Operador de câmera', 'Maquiador(a)', 'Produtor(a)'],
   },
+  {
+    id: 'ent-16',
+    name: 'Show de Rock',
+    theme: 'entretenimento',
+    roles: ['Vocalista', 'Guitarrista', 'Baterista', 'Fã na grade', 'Segurança', 'Técnico de som', 'Vendedor de cerveja'],
+  },
+  {
+    id: 'ent-17',
+    name: 'Boliche',
+    theme: 'entretenimento',
+    roles: ['Jogador(a) profissional', 'Iniciante', 'Atendente dos sapatos', 'Garçom', 'Aniversariante', 'Técnico da máquina', 'Criança com proteção na canaleta'],
+  },
+  {
+    id: 'ent-18',
+    name: 'Sala de Escape',
+    theme: 'entretenimento',
+    roles: ['Monitor(a)', 'Jogador(a) esperto', 'Jogador(a) em pânico', 'Ator fantasiado', 'Recepcionista', 'Grupo de amigos', 'Criador dos enigmas'],
+  },
+  {
+    id: 'ent-19',
+    name: 'Desfile de Moda',
+    theme: 'entretenimento',
+    roles: ['Modelo', 'Estilista', 'Fotógrafo(a)', 'Maquiador(a)', 'Jornalista de moda', 'Celebridade na primeira fila', 'Produtor(a)'],
+  },
+  {
+    id: 'ent-20',
+    name: 'Rodeio',
+    theme: 'entretenimento',
+    roles: ['Peão', 'Locutor', 'Palhaço de rodeio', 'Juiz', 'Rainha do rodeio', 'Vendedor de pamonha', 'Fã de chapéu'],
+  },
+  {
+    id: 'ent-21',
+    name: 'Aula de Dança',
+    theme: 'entretenimento',
+    roles: ['Professor(a)', 'Aluno(a) com dois pés esquerdos', 'Dançarino(a) experiente', 'Casal de noivos', 'Pianista', 'Recepcionista', 'Idoso(a) animado'],
+  },
+  {
+    id: 'ent-22',
+    name: 'Campeonato de Videogame',
+    theme: 'entretenimento',
+    roles: ['Jogador(a) profissional', 'Narrador', 'Técnico da equipe', 'Fã com cartaz', 'Patrocinador', 'Juiz da partida', 'Streamer'],
+  },
+  {
+    id: 'ent-23',
+    name: 'Noite de Stand-up',
+    theme: 'entretenimento',
+    roles: ['Comediante', 'Apresentador(a)', 'Plateia da primeira fila', 'Garçom', 'Técnico de luz', 'Comediante iniciante', 'Pessoa que não ri'],
+  },
+  {
+    id: 'ent-24',
+    name: 'Festa Infantil',
+    theme: 'entretenimento',
+    roles: ['Aniversariante', 'Mãe/Pai organizando', 'Animador(a)', 'Palhaço', 'Garçom de salgadinho', 'Fotógrafo(a)', 'Criança que chora'],
+  },
+  {
+    id: 'ent-25',
+    name: 'Bar de Karaokê',
+    theme: 'entretenimento',
+    roles: ['Cantor(a) desafinado', 'DJ', 'Barman', 'Garçom', 'Grupo de amigos', 'Aniversariante', 'Dono(a) do bar'],
+  },
 
-  // Fantasia & Sci-Fi (15)
+  // Fantasia & Sci-Fi (25)
   {
     id: 'sci-01',
     name: 'Estação Espacial',
@@ -391,5 +571,65 @@ export const ESPIAO_LOCATIONS: EspiaoLocation[] = [
     name: 'Quartel de Super-Heróis',
     theme: 'fantasia_scifi',
     roles: ['Líder da equipe', 'Herói novato', 'Vilão infiltrado', 'Mordomo', 'Inventor de armaduras', 'Ajudante mascarado', 'Jornalista'],
+  },
+  {
+    id: 'sci-16',
+    name: 'Covil do Dragão',
+    theme: 'fantasia_scifi',
+    roles: ['Dragão', 'Cavaleiro', 'Princesa', 'Caçador de tesouros', 'Mago', 'Escudeiro', 'Ladrão de ouro'],
+  },
+  {
+    id: 'sci-17',
+    name: 'Cidade do Futuro',
+    theme: 'fantasia_scifi',
+    roles: ['Robô mordomo', 'Piloto de carro voador', 'Cientista', 'Policial cibernético', 'Turista do passado', 'Hacker', 'Prefeito(a) holográfico'],
+  },
+  {
+    id: 'sci-18',
+    name: 'Fábrica de Brinquedos Mágica',
+    theme: 'fantasia_scifi',
+    roles: ['Inventor(a)', 'Duende operário', 'Boneco que ganhou vida', 'Inspetor de qualidade', 'Criança visitante', 'Empacotador', 'Gerente'],
+  },
+  {
+    id: 'sci-19',
+    name: 'Mina dos Anões',
+    theme: 'fantasia_scifi',
+    roles: ['Anão minerador', 'Ferreiro', 'Rei dos anões', 'Explorador perdido', 'Troll', 'Mercador de joias', 'Guarda'],
+  },
+  {
+    id: 'sci-20',
+    name: 'Torre do Feiticeiro',
+    theme: 'fantasia_scifi',
+    roles: ['Feiticeiro', 'Aprendiz', 'Gato falante', 'Coruja mensageira', 'Cavaleiro em busca de ajuda', 'Bruxa rival', 'Espírito preso no espelho'],
+  },
+  {
+    id: 'sci-21',
+    name: 'Colônia em Marte',
+    theme: 'fantasia_scifi',
+    roles: ['Comandante', 'Engenheiro(a)', 'Botânico(a)', 'Médico(a)', 'Robô de manutenção', 'Colono recém-chegado', 'Geólogo(a)'],
+  },
+  {
+    id: 'sci-22',
+    name: 'Máquina do Tempo',
+    theme: 'fantasia_scifi',
+    roles: ['Inventor(a) maluco', 'Assistente', 'Viajante perdido', 'Cavaleiro trazido do passado', 'Agente da patrulha do tempo', 'Dinossauro filhote', 'Versão futura de si mesmo'],
+  },
+  {
+    id: 'sci-23',
+    name: 'Reino das Fadas',
+    theme: 'fantasia_scifi',
+    roles: ['Rainha das fadas', 'Fada madrinha', 'Gnomo jardineiro', 'Unicórnio', 'Criança que se perdeu', 'Duende travesso', 'Guardião do portal'],
+  },
+  {
+    id: 'sci-24',
+    name: 'Cidade Tomada por Zumbis',
+    theme: 'fantasia_scifi',
+    roles: ['Sobrevivente', 'Zumbi', 'Cientista atrás da cura', 'Militar', 'Médico(a)', 'Saqueador', 'Radialista'],
+  },
+  {
+    id: 'sci-25',
+    name: 'Arena de Robôs',
+    theme: 'fantasia_scifi',
+    roles: ['Piloto de robô', 'Mecânico(a)', 'Narrador', 'Juiz', 'Torcedor', 'Inventor(a) rival', 'Robô campeão'],
   },
 ];

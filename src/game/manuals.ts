@@ -78,4 +78,46 @@ export const MANUALS: Record<string, Manual> = {
       'O ladrão vence quando todas as vítimas caem ou o tempo acaba. Toquem em Encerrar rodada para registrar.',
     ],
   },
+  'quem-sou-eu': {
+    goal: 'Adivinhar o maior número de palavras com as dicas da sua equipe antes do tempo acabar.',
+    setup: [
+      'Dividam-se em 2 a 4 equipes, com pelo menos 2 pessoas em cada.',
+      'Escolham o tempo de cada vez, quantas rodadas cada equipe joga e as categorias.',
+    ],
+    steps: [
+      'A equipe da vez escolhe quem vai adivinhar. Essa pessoa toca em Começar e põe o celular de pé na testa, com a tela virada para a equipe.',
+      'A equipe dá dicas sem dizer a palavra. Quem está com o celular tenta adivinhar.',
+      'Acertou? Incline o celular para baixo, com a tela olhando o chão. Quer pular? Incline para cima. Depois volte o celular para a testa.',
+      'Se o sensor não funcionar, a equipe toca em Acertou ou Pular na tela.',
+      'Quando o tempo acaba, a equipe confere a lista, corrige o que precisar e passa a vez.',
+    ],
+    rules: [
+      'Não vale dizer a palavra, parte dela nem traduzir para outra língua.',
+      'Vale mímica, sons e dicas do tipo “começa com…”, se o grupo combinar antes.',
+      'Cada palavra acertada vale 1 ponto. Pular não tira ponto.',
+    ],
+    ending: [
+      'Depois que todas as equipes jogarem o número de rodadas combinado, vence quem tiver mais pontos.',
+    ],
+  },
+  'batata-quente': {
+    goal: 'Não estar com o celular na mão quando a batata explodir.',
+    setup: [
+      'Sentem-se em roda e escrevam o nome de quem vai jogar.',
+      'Escolham o tamanho do pavio, os temas e quantas queimaduras eliminam alguém.',
+    ],
+    steps: [
+      'Quem começa toca em Acender. O app mostra um tema, como “Frutas”, e às vezes uma letra.',
+      'Quem está com o celular diz uma resposta que ainda não foi dita e passa para a pessoa ao lado.',
+      'O tique-taque acelera, mas ninguém sabe quando a batata vai explodir.',
+      'Quando explodir, toquem no nome de quem estava com o celular. Essa pessoa leva uma queimadura.',
+      'Quem se queimou começa a próxima rodada com um tema novo.',
+    ],
+    rules: [
+      'Não vale repetir uma resposta já dita na rodada.',
+      'Só passa o celular depois de dizer uma resposta válida. Na dúvida, a roda decide.',
+      'Se a letra estiver ligada, as respostas precisam começar com ela.',
+    ],
+    ending: ['Perde quem chegar primeiro ao número de queimaduras combinado.'],
+  },
 };

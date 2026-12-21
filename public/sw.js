@@ -3,7 +3,7 @@
 const VERSION = new URL(self.location.href).searchParams.get('v') || 'dev';
 const CACHE = `gamecenter-${VERSION}`;
 
-const PAGES = ['/', '/jogos/imagem-e-acao', '/jogos/espiao', '/jogos/vitima-detetive-ladrao'];
+const PAGES = ['/', '/jogos/imagem-e-acao', '/jogos/espiao', '/jogos/vitima-detetive-ladrao', '/jogos/quem-sou-eu', '/jogos/batata-quente'];
 const FILES = [
   '/manifest.webmanifest',
   '/icons/icon-192.png',

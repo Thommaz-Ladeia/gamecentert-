@@ -7,12 +7,17 @@ import { GAMES, MANUALS, getGameBySlug } from '@/game';
 import { EspiaoRoom } from '@/components/games/espiao/EspiaoRoom';
 import { ImagemAcaoRoom } from '@/components/games/imagem-e-acao/ImagemAcaoRoom';
 import { VitimaDetetiveLadraoRoom } from '@/components/games/vitima-detetive-ladrao/VitimaDetetiveLadraoRoom';
+import { QuemSouEuRoom } from '@/components/games/quem-sou-eu/QuemSouEuRoom';
+import { BatataQuenteRoom } from '@/components/games/batata-quente/BatataQuenteRoom';
 import { ManualButton } from '@/components/ManualButton';
+import { GameIcon } from '@/components/GameIcon';
 
 const ROOMS: Record<string, ComponentType> = {
   'imagem-e-acao': ImagemAcaoRoom,
   espiao: EspiaoRoom,
   'vitima-detetive-ladrao': VitimaDetetiveLadraoRoom,
+  'quem-sou-eu': QuemSouEuRoom,
+  'batata-quente': BatataQuenteRoom,
 };
 
 interface GamePageProps {
@@ -41,8 +46,8 @@ export default async function GamePage({ params }: GamePageProps) {
 
   return (
     <div className="mx-auto max-w-lg" style={{ '--game': game.color } as CSSProperties}>
-      <header className="sticky top-0 z-30 bg-ground pt-[env(safe-area-inset-top)]">
-        <div className="flex h-14 items-center gap-1 pl-1.5 pr-1">
+      <header className="sticky top-0 z-30 border-b border-white/5 bg-ground pt-[env(safe-area-inset-top)]">
+        <div className="flex h-16 items-center gap-2 pl-1.5 pr-1">
           <Link
             href="/"
             aria-label="Voltar aos jogos"
@@ -50,11 +55,19 @@ export default async function GamePage({ params }: GamePageProps) {
           >
             <ArrowLeft className="size-5" />
           </Link>
-          <h1 className="min-w-0 flex-1 text-base font-semibold leading-tight">{game.title}</h1>
+          <span
+            aria-hidden
+            className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-accent text-ink"
+          >
+            <GameIcon slug={slug} className="size-[1.125rem]" strokeWidth={2.25} />
+          </span>
+          <h1 className="font-display min-w-0 flex-1 text-xl font-bold leading-[1.05]">
+            {game.title}
+          </h1>
           <ManualButton title={game.title} manual={MANUALS[slug]} />
         </div>
       </header>
-      <main className="px-4 pb-6 pt-1">
+      <main className="px-4 pb-6 pt-3">
         <Room />
       </main>
     </div>

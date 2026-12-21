@@ -28,6 +28,24 @@ export const GAMES: Game[] = [
     playersLabel: '3 a 16 jogadores',
     color: '#ff8c73',
   },
+  {
+    slug: 'quem-sou-eu',
+    title: 'Quem Sou Eu?',
+    subtitle: 'Celular na testa: sua equipe dá as dicas.',
+    description:
+      'Coloque o celular na testa e adivinhe a palavra com as dicas da sua equipe. Incline para baixo quando acertar.',
+    playersLabel: '4 ou mais jogadores',
+    color: '#7cc4ff',
+  },
+  {
+    slug: 'batata-quente',
+    title: 'Batata Quente',
+    subtitle: 'Responda o tema e passe o celular antes que exploda.',
+    description:
+      'Cada um diz uma resposta para o tema e passa o celular. Quem estiver com a batata quando ela explodir se queima.',
+    playersLabel: '3 a 16 jogadores',
+    color: '#ff86c0',
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

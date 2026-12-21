@@ -71,3 +71,13 @@ export function playVictoryFanfare(): void {
   playTone(783.99, 130, 'triangle', 0.09, 0.24);
   playTone(1046.5, 340, 'triangle', 0.1, 0.36);
 }
+
+export function playFuseTick(): void {
+  playTone(1320, 40, 'square', 0.03);
+}
+
+export function playExplosion(): void {
+  playTone(180, 380, 'sawtooth', 0.14, 0);
+  playTone(120, 520, 'sawtooth', 0.14, 0.06);
+  playTone(70, 700, 'triangle', 0.16, 0.12);
+}
