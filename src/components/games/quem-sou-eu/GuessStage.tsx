@@ -1,6 +1,7 @@
 'use client';
 
 import { Check, SkipForward, X } from 'lucide-react';
+import { TopEdge } from '@/components/TopEdge';
 
 export type Flash = 'correct' | 'skip' | null;
 
@@ -46,6 +47,7 @@ export function GuessStage({
       className="fixed inset-0 z-[60] flex flex-col bg-accent pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.75rem)] text-ink transition-colors duration-150"
       style={flashStyle ? { backgroundColor: flashStyle.background } : undefined}
     >
+      <TopEdge color={flashStyle?.background ?? 'var(--game)'} />
       <div className="flex items-center justify-between gap-3 px-3">
         <button
           type="button"

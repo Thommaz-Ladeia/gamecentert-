@@ -1,6 +1,7 @@
 'use client';
 
 import { Bomb } from 'lucide-react';
+import { TopEdge } from '@/components/TopEdge';
 
 interface FuseStageProps {
   prompt: string;
@@ -21,6 +22,7 @@ export function FuseStage({ prompt, letter, exploded, tick, onCancel, onContinue
         aria-labelledby="batata-bum"
         className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-[#ff5a4f] px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[env(safe-area-inset-top)] text-center text-ink"
       >
+        <TopEdge color="#ff5a4f" />
         <p id="batata-bum" className="font-display text-[7rem] font-extrabold leading-none">
           BUM!
         </p>
@@ -43,6 +45,7 @@ export function FuseStage({ prompt, letter, exploded, tick, onCancel, onContinue
       aria-label="Batata acesa"
       className="fixed inset-0 z-[60] flex flex-col bg-accent px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[calc(env(safe-area-inset-top)+0.75rem)] text-ink"
     >
+      <TopEdge color="var(--game)" />
       <div className="flex justify-end">
         <button type="button" onClick={onCancel} className="min-h-11 px-2 text-sm font-semibold">
           Cancelar rodada
